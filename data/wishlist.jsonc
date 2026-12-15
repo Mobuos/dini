@@ -94,6 +94,24 @@
     "observation": "Simon Stålenhag"
   },
   {
+    "title": "Games: Agency as Art",
+    "tags": ["📚"],
+    "price": 2,
+    "link": "https://a.co/d/0bzKcBwy",
+    "coverImage": "../resources/wl-images/Games Agency as Art.jpg",
+    "coverOffset": [0.0, -0.45],
+    "observation": "C. Thi Nguyen"
+  },
+  {
+    "title": "The Score: How to Stop Playing Somebody Else's Game",
+    "tags": ["📚"],
+    "price": 2,
+    "link": "https://a.co/d/02yyk33s",
+    "coverImage": "../resources/wl-images/The Score.jpg",
+    "coverOffset": [0.0, -0.5],
+    "observation": "C. Thi Nguyen"
+  },
+  {
     "title": "Steam",
     "tags": ["🕹️"],
     "price": 1,
