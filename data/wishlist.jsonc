@@ -112,6 +112,14 @@
     "observation": "C. Thi Nguyen"
   },
   {
+    "title": "Humankind: A Hopeful Story",
+    "tags": ["📚"],
+    "price": 2,
+    "link": "https://a.co/d/09mz80KF",
+    "coverImage": "../resources/wl-images/humankind.jpg",
+    "observation": "Rutger Bregman"
+  },
+  {
     "title": "Steam",
     "tags": ["🕹️"],
     "price": 1,
